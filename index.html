@@ -1,0 +1,3160 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>анти ии qwen академия | методические рекомендации по биологии</title>
+  <meta name="description" content="Бесплатный социальный офлайн-проект. Методические рекомендации по биологии для учителей по преподаванию учебного предмета в образовательных организациях с высокой долей обучающихся с рисками учебной неуспешности. Таблицы, схемы, клетка, генетика, эволюция, экосистемы, человек, типы уроков, лекционно-семинарская система, формирующее оценивание. Белый фон, чёрные буквы, работает без интернета.">
+
+  <!-- favicon.ico должен лежать рядом с index.html -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="favicon.ico">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    a {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      text-decoration: none;
+      border-bottom: 2px solid #000000;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid #000000;
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: #000000;
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 0 0 10px 0;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #ffffff;
+      border-bottom: 2px solid #000000;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .logo-wrap {
+      width: 46px;
+      height: 46px;
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .brand-logo,
+    .brand-logo-fallback {
+      width: 46px;
+      height: 46px;
+      display: block;
+      object-fit: contain;
+      background: #ffffff;
+    }
+
+    .brand-logo-fallback {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo-fallback {
+      display: block;
+    }
+
+    .brand strong {
+      display: block;
+      font-size: 16px;
+      line-height: 1.2;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+
+    .brand small {
+      display: block;
+      color: #000000;
+      font-size: 12px;
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: 900px;
+    }
+
+    nav a {
+      color: #000000;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 13px;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 2px;
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      border-bottom-color: #000000;
+      text-decoration: none;
+    }
+
+    main {
+      padding-bottom: 40px;
+    }
+
+    section {
+      padding: 28px 0;
+      scroll-margin-top: 110px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.05;
+      margin: 16px 0;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: clamp(24px, 3vw, 34px);
+      margin: 0 0 14px;
+      line-height: 1.15;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin: 20px 0 10px;
+      line-height: 1.25;
+    }
+
+    h4 {
+      font-size: 16px;
+      margin: 16px 0 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 12px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      background: #ffffff;
+      font-size: 13px;
+      font-weight: 850;
+      line-height: 1.2;
+    }
+
+    .lead {
+      color: #000000;
+      max-width: 72ch;
+      font-size: 16px;
+    }
+
+    .note {
+      color: #000000;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #000000;
+      background: #ffffff;
+      color: #000000;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-weight: 850;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 15px;
+      transition: transform 0.12s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      text-decoration: none;
+      border-bottom: 3px solid #000000;
+    }
+
+    .btn.small {
+      padding: 9px 12px;
+      font-size: 14px;
+      border-radius: 12px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      padding: 42px 0 24px;
+      align-items: start;
+    }
+
+    .panel {
+      border: 1px solid #000000;
+      border-radius: 22px;
+      padding: 22px;
+      background: #ffffff;
+    }
+
+    .panel h3 {
+      margin-top: 0;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .metric {
+      border: 1px solid #000000;
+      border-radius: 16px;
+      padding: 14px;
+      background: #ffffff;
+      min-height: 78px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 22px;
+      margin-bottom: 4px;
+      line-height: 1.1;
+    }
+
+    .metric span {
+      color: #000000;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 10px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 850;
+      margin-bottom: 10px;
+      background: #ffffff;
+    }
+
+    .callout {
+      border: 1px solid #000000;
+      border-left: 6px solid #000000;
+      padding: 14px 16px;
+      margin: 14px 0;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0;
+      font-size: 0.95rem;
+      break-inside: auto;
+    }
+
+    caption {
+      text-align: left;
+      font-weight: 900;
+      padding-bottom: 8px;
+    }
+
+    th,
+    td {
+      border: 1px solid #000000;
+      padding: 9px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: #ffffff;
+      font-weight: 900;
+    }
+
+    tr {
+      break-inside: avoid;
+    }
+
+    .formula-box {
+      border: 1px dashed #000000;
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .formula-box h4 {
+      margin-top: 0;
+    }
+
+    .formula {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 18px;
+      text-align: center;
+      padding: 10px 0;
+      overflow-wrap: anywhere;
+    }
+
+    .formula sub,
+    .formula sup {
+      font-size: 70%;
+    }
+
+    .bio {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      overflow-wrap: anywhere;
+    }
+
+    .term {
+      font-weight: 900;
+    }
+
+    .checklist {
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .checklist li {
+      position: relative;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      padding: 12px 14px 12px 42px;
+      background: #ffffff;
+      margin-bottom: 0;
+      break-inside: avoid;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checklist li::before {
+      content: "☐";
+      position: absolute;
+      left: 12px;
+      top: 11px;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .checklist li.done {
+      border-width: 3px;
+      padding: 11px 13px 11px 41px;
+      font-weight: 850;
+    }
+
+    .checklist li.done::before {
+      content: "☒";
+    }
+
+    .algorithm {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .algorithm li {
+      position: relative;
+      padding-left: 44px;
+      margin-bottom: 0;
+      break-inside: avoid;
+    }
+
+    .algorithm li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      border: 1px solid #000000;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      background: #ffffff;
+    }
+
+    .scheme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .scheme-card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .scheme-card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .scheme-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid #000000;
+      border-radius: 12px;
+      background: #ffffff;
+      margin: 10px 0;
+    }
+
+    .scheme-svg rect {
+      fill: #ffffff;
+      stroke: #000000;
+      stroke-width: 2;
+    }
+
+    .scheme-svg line,
+    .scheme-svg path {
+      stroke: #000000;
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .scheme-svg polygon {
+      fill: #000000;
+    }
+
+    .scheme-svg circle {
+      fill: #ffffff;
+      stroke: #000000;
+      stroke-width: 2;
+    }
+
+    .scheme-svg text {
+      fill: #000000;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    .scheme-svg .small {
+      font-size: 11px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .support-card {
+      border: 2px solid #000000;
+      border-radius: 24px;
+      padding: 24px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .support-card h2 {
+      margin-top: 0;
+    }
+
+    .phone {
+      font-weight: 900;
+      text-decoration: none;
+      border-bottom: 2px dashed #000000;
+      color: #000000;
+      white-space: nowrap;
+    }
+
+    .phone:hover {
+      border-bottom-style: solid;
+      text-decoration: none;
+    }
+
+    .inline-control {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+
+    footer {
+      padding: 28px 0 46px;
+      color: #000000;
+      text-align: center;
+      border-top: 2px solid #000000;
+      margin-top: 24px;
+      font-size: 14px;
+    }
+
+    #toastRegion {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 1000;
+      display: grid;
+      gap: 10px;
+      max-width: min(380px, calc(100vw - 32px));
+    }
+
+    .toast {
+      padding: 12px 14px;
+      border: 2px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      font-weight: 850;
+    }
+
+    .toast.error {
+      background: #ffffff;
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        gap: 8px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+    }
+
+    @media print {
+      header,
+      nav,
+      .actions,
+      .btn,
+      button,
+      #toastRegion,
+      .skip-link {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+      }
+
+      .container {
+        width: 100%;
+      }
+
+      section {
+        padding: 12px 0;
+      }
+
+      .panel,
+      .card,
+      .scheme-card,
+      .support-card,
+      .callout,
+      .formula-box {
+        background: #ffffff;
+        break-inside: avoid;
+      }
+
+      .table-wrap {
+        overflow: visible;
+      }
+
+      .checklist li.done {
+        background: #ffffff;
+      }
+
+      table {
+        font-size: 10.5pt;
+      }
+
+      a[href^="http"]::after,
+      a[href^="tel"]::after {
+        content: " (" attr(href) ")";
+        font-size: 90%;
+        color: #000000;
+      }
+
+      .support-card {
+        border: 1px solid #000000;
+      }
+
+      .phone {
+        border-bottom: 1px solid #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">перейти к содержимому</a>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <span class="logo-wrap">
+          <img
+            class="brand-logo"
+            src="favicon.ico"
+            alt="логотип анти ии qwen академия"
+            onerror="this.parentElement.classList.add('img-error')"
+          >
+          <svg class="brand-logo-fallback" viewBox="0 0 64 64" role="img" aria-label="запасной логотип анти ии qwen академия">
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#000000"></rect>
+            <circle cx="30" cy="30" r="16" fill="none" stroke="#ffffff" stroke-width="5"></circle>
+            <path d="M40 40 L52 52" stroke="#ffffff" stroke-width="6" stroke-linecap="round"></path>
+          </svg>
+        </span>
+
+        <div>
+          <strong>анти ии qwen академия</strong>
+          <small>методические рекомендации по биологии • 2027</small>
+        </div>
+      </div>
+
+      <nav aria-label="основная навигация">
+        <a href="#why">зачем</a>
+        <a href="#diagnostics">диагностика</a>
+        <a href="#problems">проблемы</a>
+        <a href="#program">программа</a>
+        <a href="#modules">модули</a>
+        <a href="#representations">модели</a>
+        <a href="#cell">клетка</a>
+        <a href="#kingdoms">царства</a>
+        <a href="#genetics">генетика</a>
+        <a href="#evolution">эволюция</a>
+        <a href="#ecosystems">экосистемы</a>
+        <a href="#human">человек</a>
+        <a href="#lessons">уроки</a>
+        <a href="#lss">лекции</a>
+        <a href="#methods">методы</a>
+        <a href="#assessment">оценивание</a>
+        <a href="#errors">ошибки</a>
+        <a href="#exam">экзамен</a>
+        <a href="#checklist">чек-лист</a>
+        <a href="#about">о проекте</a>
+        <a href="#support">поддержать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" id="top">
+      <div>
+        <span class="badge">бесплатный социальный офлайн-проект</span>
+        <h1>методические рекомендации по биологии</h1>
+        <p class="lead">
+          Для учителей по преподаванию учебного предмета в образовательных организациях
+          с высокой долей обучающихся с рисками учебной неуспешности.
+        </p>
+        <p class="lead">
+          Материал помогает учителю выявить причины трудностей, систематизировать биологические
+          понятия, уровни организации живой природы, клеточные процессы, генетику, эволюцию,
+          экосистемы, организм человека, а также выстроить работу через таблицы, схемы,
+          модульную систему, лекционно-семинарские занятия, формирующее оценивание
+          и подготовку к экзамену без механического прорешивания вариантов.
+        </p>
+
+        <div class="actions">
+          <button class="btn" type="button" onclick="window.print()">печать / pdf</button>
+          <a class="btn" href="#diagnostics">таблицы диагностики</a>
+          <a class="btn" href="#cell">клетка и процессы</a>
+          <a class="btn" href="#checklist">чек-лист учителя</a>
+          <a class="btn" href="#support">поддержать проект</a>
+        </div>
+      </div>
+
+      <aside class="panel" aria-label="краткая информация о документе">
+        <h3>быстрые ориентиры</h3>
+        <div class="metrics">
+          <div class="metric">
+            <strong>21</strong>
+            <span>раздел</span>
+          </div>
+          <div class="metric">
+            <strong>25</strong>
+            <span>таблиц</span>
+          </div>
+          <div class="metric">
+            <strong>9</strong>
+            <span>схем и формул</span>
+          </div>
+          <div class="metric">
+            <strong>0</strong>
+            <span>сбора данных</span>
+          </div>
+        </div>
+
+        <p class="note">
+          Основа: методические рекомендации В.С. Рохлова, 2020 г., анализ типичных проблем
+          подготовки участников ЕГЭ по биологии, открытые банковские материалы ФИПИ.
+        </p>
+        <p class="note">
+          Перед публичным использованием сверяйте нумерацию, формат и критерии
+          экзаменационных заданий с актуальной спецификацией текущего года.
+        </p>
+      </aside>
+    </section>
+
+    <section id="why">
+      <h2>1. зачем нужен проект</h2>
+      <p>
+        Частой причиной учебной неуспешности обучающихся является слабая сформированность
+        метапредметных умений и/или существенные пробелы в базовой предметной подготовке.
+      </p>
+      <p>
+        Биология требует одновременного владения терминологией, знаниями о живых объектах,
+        умениями устанавливать связь строения и функции, читать таблицы, схемы, графики,
+        решать генетические задачи и объяснять биологические процессы причинно-следственными
+        рассуждениями.
+      </p>
+      <p>
+        Слабоуспевающий ученик часто не «не хочет учиться», а не понимает, как связаны
+        термин, объект, процесс, таблица, схема и вывод. Проект помогает учителю выстроить
+        адресную работу: диагностировать дефицит, скорректировать программу, ввести опорные
+        таблицы и сформировать устойчивый способ действия.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Главный принцип:</strong> по итогам диагностики складывается содержательная
+          картина проблем в обучении каждого класса, которая берётся за основу адресной
+          корректировки методики работы учителя и образовательных программ.
+        </p>
+        <p>
+          <strong>Ключевой вопрос учителя:</strong> не только «Какой ответ?»,
+          но и <strong>«Как ты это узнал: по термину, схеме, таблице, процессу или примеру?»</strong>
+        </p>
+      </div>
+    </section>
+
+    <section id="diagnostics">
+      <h2>2. диагностика рисков учебной неуспешности</h2>
+      <p>
+        Перед корректировкой методики важно понять, какая именно проблема преобладает
+        в классе или у конкретного ученика.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 1. карта диагностики по биологии</caption>
+          <thead>
+            <tr>
+              <th>признак проблемы</th>
+              <th>что проверять</th>
+              <th>первый шаг учителя</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Слабые читательские навыки и работа с информацией</td>
+              <td>
+                Умение понять условие, выделить объект, процесс, признак, вопрос, таблицу,
+                схему, график, фрагмент текста.
+              </td>
+              <td>
+                Учить выписывать ключевые слова, пересказывать условие своими словами,
+                находить ответ в таблице или схеме.
+              </td>
+            </tr>
+            <tr>
+              <td>Слабая самоорганизация и самокоррекция</td>
+              <td>
+                Умение планировать ответ, проверять полноту, замечать противоречие,
+                исправлять ошибку без подсказки.
+              </td>
+              <td>
+                Вводить алгоритм: понял вопрос → выбрал объект или процесс → привёл доказательство →
+                проверил полноту → сформулировал ответ.
+              </td>
+            </tr>
+            <tr>
+              <td>Пробелы в биологической терминологии</td>
+              <td>
+                Основные термины, символика, уровни организации живой природы, признаки
+                клеток, тканей, органов, организмов, популяций, экосистем.
+              </td>
+              <td>
+                Использовать опорные таблицы терминов, карточки «термин — признак — пример»,
+                сравнительные таблицы объектов.
+              </td>
+            </tr>
+            <tr>
+              <td>Неумение устанавливать связь строения и функции</td>
+              <td>
+                Объяснение: почему орган или клетка выполняет функцию, какое строение
+                это обеспечивает.
+              </td>
+              <td>
+                Тренировать схему: строение → свойство → функция → значение для организма.
+              </td>
+            </tr>
+            <tr>
+              <td>Слабые навыки решения генетических задач</td>
+              <td>
+                Доминантный и рецессивный признак, генотип, фенотип, гаметы, решётка Пеннета,
+                вероятность, родословная.
+              </td>
+              <td>
+                Начинать с простых моногибридных скрещиваний, таблиц гамет и схемы
+                «родители → гаметы → потомки».
+              </td>
+            </tr>
+            <tr>
+              <td>Массовые одинаковые пробелы в классе</td>
+              <td>
+                Одни и те же ошибки в цитологии, генетике, эволюции, экологии, анатомии
+                человека, работе с таблицами.
+              </td>
+              <td>
+                Корректировать рабочую программу: включать компенсирующее повторение,
+                модульные темы, индивидуальные и групповые задания.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="problems">
+      <h2>3. типичные проблемы по биологии</h2>
+      <p>
+        Анализ подготовки обучающихся, балансирующих на грани минимального балла, показывает,
+        что трудности связаны не только с отдельными темами, но и с общим непониманием
+        биологического языка, уровней организации и логических связей.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 2. неосвоенные знания и умения</caption>
+          <thead>
+            <tr>
+              <th>категория</th>
+              <th>что не освоено</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>знания</td>
+              <td>
+                Основные биологические термины и символика; методы изучения живой природы;
+                уровни организации живой природы; движущие силы, направления и результаты
+                эволюции; строение клетки, метаболизм, жизненный цикл; генетическая информация
+                и хромосомный набор; закономерности наследственности и изменчивости; онтогенез;
+                селекция и биотехнология; многообразие организмов; сущность биологических процессов.
+              </td>
+            </tr>
+            <tr>
+              <td>умения</td>
+              <td>
+                Сравнивать организмы; характеризовать и определять принадлежность к таксону;
+                распознавать биологические объекты и процессы по описанию, рисункам, графикам,
+                диаграммам; решать простейшие биологические задачи; определять, сравнивать,
+                классифицировать; устанавливать взаимосвязи; выявлять общие и отличительные
+                признаки; составлять схемы пищевых цепей; применять знания в изменённой ситуации.
+              </td>
+            </tr>
+            <tr>
+              <td>метапредметные умения</td>
+              <td>
+                Устанавливать причинно-следственные связи; проводить анализ и синтез;
+                формулировать выводы; решать качественные и количественные биологические задачи;
+                использовать теоретические знания в практической деятельности и повседневной жизни.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <span class="tag">термины</span>
+          <h3>слабое владение символикой</h3>
+          <p>
+            Обучающиеся не уверенно используют основные биологические термины, символы,
+            обозначения генов, хромосом, тканевых и органоидных структур.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">клетка</span>
+          <h3>не освоены свойства клетки</h3>
+          <p>
+            Затруднения вызывает строение клетки, обмен веществ, деление, генетическая
+            информация, хромосомный набор, соматические и половые клетки.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">генетика</span>
+          <h3>слабые задачи</h3>
+          <p>
+            Не сформированы приёмы решения генетических задач: определение гамет,
+            генотипов, фенотипов, вероятности, анализа родословных.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">эволюция</span>
+          <h3>непонимание механизмов</h3>
+          <p>
+            Обучающиеся смешивают изменчивость, наследственность, отбор, изоляцию,
+            приспособленность и видообразование.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">экосистемы</span>
+          <h3>нарушены связи</h3>
+          <p>
+            Трудности в определении ролей организмов, цепях питания, круговороте веществ,
+            смене сообществ и влиянии факторов среды.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">человек</span>
+          <h3>фрагментарные знания</h3>
+          <p>
+            Системы организма изучаются отдельно, но не формируется понимание взаимосвязи
+            органов, гигиенических норм и здорового образа жизни.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="program">
+      <h2>4. корректировка образовательной программы</h2>
+      <p>
+        Если в классе высокая доля обучающихся с рисками учебной неуспешности, обычная уроковая
+        последовательность может быть недостаточной. Программа должна быть адаптирована под
+        реальный уровень подготовки учащихся.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 3. ориентиры по корректировке программы</caption>
+          <thead>
+            <tr>
+              <th>направление</th>
+              <th>что делать</th>
+              <th>зачем</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Модульная система</td>
+              <td>
+                Построить программу в виде блоков-модулей, внутри которых материал структурирован:
+                цели, содержание, практика, контроль, рефлексия.
+              </td>
+              <td>
+                Обеспечивает целостность, завершённость, полноту и логичность учебного материала.
+              </td>
+            </tr>
+            <tr>
+              <td>Компенсирующее повторение</td>
+              <td>
+                Включить повторение базовых тем основной школы: клетка, ткани, органы, системы,
+                наследственность, изменчивость, экосистема, организм человека.
+              </td>
+              <td>
+                Многие ошибки в 10–11 классах вызваны пробелами в базовых понятиях.
+              </td>
+            </tr>
+            <tr>
+              <td>Поэтапное введение материала</td>
+              <td>
+                Снижение темпа, декомпозиция понятий, подводящие упражнения, опорные таблицы.
+              </td>
+              <td>
+                Слабый ученик видит шаги и осваивает каждый элемент отдельно.
+              </td>
+            </tr>
+            <tr>
+              <td>Практическая деятельность</td>
+              <td>
+                Лабораторные работы, наблюдения, микропрепараты, сравнение объектов,
+                описание схем, решение генетических задач.
+              </td>
+              <td>
+                Переводит абстрактные термины в наблюдаемый опыт.
+              </td>
+            </tr>
+            <tr>
+              <td>Лекционно-семинарская система</td>
+              <td>
+                Использовать лекции, семинары, практикумы, консультации, дискуссии, зачёты.
+              </td>
+              <td>
+                Обеспечивает смену видов деятельности и более глубокое освоение темы.
+              </td>
+            </tr>
+            <tr>
+              <td>Отказ от подмены курса тестами</td>
+              <td>
+                Не сводить подготовку к прорешиванию вариантов. Использовать тематические наборы
+                и работу с текстом, таблицами, схемами.
+              </td>
+              <td>
+                Формирует понимание биологии, а не навык угадывания.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> подготовка к экзамену не должна подменять обучение биологии.
+          Иначе учащиеся учатся выбирать ответ, но не умеют объяснять связь строения и функции,
+          работать с таблицами, решать генетические задачи и приводить биологические примеры.
+        </p>
+      </div>
+    </section>
+
+    <section id="modules">
+      <h2>5. модули курса биологии</h2>
+      <p>
+        Одной из наиболее перспективных форм обучения является модульная система.
+        Принцип модульности предполагает целостность и завершённость, полноту и логичность
+        построения единиц учебного материала в виде блоков-модулей.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 4. содержательные модули курса</caption>
+          <thead>
+            <tr>
+              <th>модуль</th>
+              <th>основное содержание</th>
+              <th>ключевые умения</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Биология как наука</td>
+              <td>
+                Методы научного познания, уровни организации живой природы, свойства живых систем.
+              </td>
+              <td>
+                Объяснять методы исследования, различать уровни организации, приводить примеры.
+              </td>
+            </tr>
+            <tr>
+              <td>Клетка</td>
+              <td>
+                Химический состав клетки, строение, органоиды, обмен веществ, фотосинтез, дыхание,
+                биосинтез белка, митоз, мейоз.
+              </td>
+              <td>
+                Сравнивать клетки, объяснять функции органоидов, читать схемы деления.
+              </td>
+            </tr>
+            <tr>
+              <td>Организм</td>
+              <td>
+                Ткани, органы, системы органов, регуляция, обмен веществ, рост и развитие.
+              </td>
+              <td>
+                Устанавливать связь строения и функции, описывать системы организма.
+              </td>
+            </tr>
+            <tr>
+              <td>Вид</td>
+              <td>
+                Генетика, наследственность, изменчивость, селекция, эволюция, видообразование.
+              </td>
+              <td>
+                Решать генетические задачи, объяснять механизмы эволюции, сравнивать виды.
+              </td>
+            </tr>
+            <tr>
+              <td>Экосистемы</td>
+              <td>
+                Компоненты экосистемы, пищевые цепи, круговорот веществ, сменяемость, устойчивость.
+              </td>
+              <td>
+                Строить пищевые цепи, определять роли организмов, объяснять последствия изменений.
+              </td>
+            </tr>
+            <tr>
+              <td>Растения. Бактерии. Грибы. Животные</td>
+              <td>
+                Многообразие организмов, строение, жизнедеятельность, размножение, роль в природе.
+              </td>
+              <td>
+                Распознавать объекты, сравнивать царства, приводить примеры значений.
+              </td>
+            </tr>
+            <tr>
+              <td>Организм человека и его здоровье</td>
+              <td>
+                Системы органов, гигиена, профилактика, влияние факторов среды, здоровый образ жизни.
+              </td>
+              <td>
+                Объяснять работу систем, соблюдать гигиенические правила, аргументировать выбор.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="scheme-grid">
+        <article class="scheme-card">
+          <h3>схема: структура модуля</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 170" role="img" aria-label="схема структуры учебного модуля">
+            <rect x="20" y="55" width="120" height="60"></rect>
+            <text x="80" y="80" text-anchor="middle">цели</text>
+            <text x="80" y="98" text-anchor="middle" class="small">планируемые результаты</text>
+
+            <line x1="140" y1="85" x2="175" y2="85"></line>
+            <polygon points="175,85 165,80 165,90"></polygon>
+
+            <rect x="180" y="55" width="120" height="60"></rect>
+            <text x="240" y="80" text-anchor="middle">содержание</text>
+            <text x="240" y="98" text-anchor="middle" class="small">теория и факты</text>
+
+            <line x1="300" y1="85" x2="335" y2="85"></line>
+            <polygon points="335,85 325,80 325,90"></polygon>
+
+            <rect x="340" y="55" width="120" height="60"></rect>
+            <text x="400" y="80" text-anchor="middle">практика</text>
+            <text x="400" y="98" text-anchor="middle" class="small">лабораторные работы</text>
+
+            <line x1="460" y1="85" x2="495" y2="85"></line>
+            <polygon points="495,85 485,80 485,90"></polygon>
+
+            <rect x="500" y="55" width="120" height="60"></rect>
+            <text x="560" y="80" text-anchor="middle">контроль</text>
+            <text x="560" y="98" text-anchor="middle" class="small">диагностика</text>
+
+            <line x1="620" y1="85" x2="655" y2="85"></line>
+            <polygon points="655,85 645,80 645,90"></polygon>
+
+            <rect x="660" y="55" width="80" height="60"></rect>
+            <text x="700" y="80" text-anchor="middle">рефлексия</text>
+            <text x="700" y="98" text-anchor="middle" class="small">обратная связь</text>
+          </svg>
+        </article>
+
+        <article class="scheme-card">
+          <h3>схема: уровни организации живой природы</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 210" role="img" aria-label="уровни организации живой природы">
+            <circle cx="70" cy="105" r="38"></circle>
+            <text x="70" y="100" text-anchor="middle" class="small">молекула</text>
+            <text x="70" y="118" text-anchor="middle" class="small">ДНК, белок</text>
+
+            <line x1="108" y1="105" x2="142" y2="105"></line>
+            <polygon points="142,105 132,100 132,110"></polygon>
+
+            <circle cx="180" cy="105" r="38"></circle>
+            <text x="180" y="100" text-anchor="middle" class="small">клетка</text>
+            <text x="180" y="118" text-anchor="middle" class="small">органоиды</text>
+
+            <line x1="218" y1="105" x2="252" y2="105"></line>
+            <polygon points="252,105 242,100 242,110"></polygon>
+
+            <circle cx="290" cy="105" r="38"></circle>
+            <text x="290" y="100" text-anchor="middle" class="small">ткань</text>
+            <text x="290" y="118" text-anchor="middle" class="small">клетки</text>
+
+            <line x1="328" y1="105" x2="362" y2="105"></line>
+            <polygon points="362,105 352,100 352,110"></polygon>
+
+            <circle cx="400" cy="105" r="38"></circle>
+            <text x="400" y="100" text-anchor="middle" class="small">орган</text>
+            <text x="400" y="118" text-anchor="middle" class="small">ткани</text>
+
+            <line x1="438" y1="105" x2="472" y2="105"></line>
+            <polygon points="472,105 462,100 462,110"></polygon>
+
+            <circle cx="510" cy="105" r="38"></circle>
+            <text x="510" y="100" text-anchor="middle" class="small">организм</text>
+            <text x="510" y="118" text-anchor="middle" class="small">системы</text>
+
+            <line x1="548" y1="105" x2="582" y2="105"></line>
+            <polygon points="582,105 572,100 572,110"></polygon>
+
+            <circle cx="620" cy="105" r="38"></circle>
+            <text x="620" y="100" text-anchor="middle" class="small">популяция</text>
+            <text x="620" y="118" text-anchor="middle" class="small">вид</text>
+
+            <line x1="658" y1="105" x2="692" y2="105"></line>
+            <polygon points="692,105 682,100 682,110"></polygon>
+
+            <circle cx="720" cy="105" r="32"></circle>
+            <text x="720" y="100" text-anchor="middle" class="small">экосистема</text>
+            <text x="720" y="118" text-anchor="middle" class="small">биосфера</text>
+          </svg>
+        </article>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> при построении рабочей программы можно воспользоваться
+          содержательными блоками, представленными в кодификаторе элементов содержания ЕГЭ.
+        </p>
+      </div>
+    </section>
+
+    <section id="representations">
+      <h2>6. формы представления биологической информации</h2>
+      <p>
+        Для биологии особенно важно умение переводить условие между несколькими формами
+        представления информации. Слабый ученик часто теряет задачу не в знании термина,
+        а в переходе: текст → схема, схема → вывод, таблица → сравнение, процесс → результат.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 5. формы представления и учебные действия</caption>
+          <thead>
+            <tr>
+              <th>форма</th>
+              <th>примеры</th>
+              <th>что должен уметь ученик</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>словесная</td>
+              <td>
+                Текст учебника, условие задания, описание организма, процесса, явления.
+              </td>
+              <td>
+                Понять условие, выделить объект, признак, процесс, вопрос, пересказать
+                своими словами.
+              </td>
+            </tr>
+            <tr>
+              <td>табличная</td>
+              <td>
+                Сравнительные таблицы клеток, тканей, органов, систем, царств, пищевых цепей.
+              </td>
+              <td>
+                Найти нужную строку и столбец, сравнить объекты, сделать вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>графическая</td>
+              <td>
+                Схемы деления, круговорота веществ, пищевых сетей, уровней организации,
+                родословных.
+              </td>
+              <td>
+                Сопоставить схему с условием, определить последовательность, найти значение.
+              </td>
+            </tr>
+            <tr>
+              <td>символическая</td>
+              <td>
+                Обозначения генов A, a, X, Y, символы полов, браков, больных, хромосомные наборы 2n, n.
+              </td>
+              <td>
+                Расшифровать обозначения, записать генотип, определить гаметы, решить задачу.
+              </td>
+            </tr>
+            <tr>
+              <td>модельная</td>
+              <td>
+                Модель клетки, ДНК, пищевой цепи, экосистемы, круговорота, родословной.
+              </td>
+              <td>
+                Понимать, что модель упрощает объект, но сохраняет существенные связи.
+              </td>
+            </tr>
+            <tr>
+              <td>экспериментальная</td>
+              <td>
+                Наблюдение микропрепаратов, описание опыта, вывод, гипотеза.
+              </td>
+              <td>
+                Отличать факт от вывода, объяснять результат, формулировать заключение.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="scheme-grid">
+        <article class="scheme-card">
+          <h3>схема: объяснение биологического процесса</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 190" role="img" aria-label="алгоритм объяснения биологического процесса">
+            <rect x="20" y="65" width="120" height="60"></rect>
+            <text x="80" y="90" text-anchor="middle">объект</text>
+            <text x="80" y="108" text-anchor="middle" class="small">что рассматриваем</text>
+
+            <line x1="140" y1="95" x2="175" y2="95"></line>
+            <polygon points="175,95 165,90 165,100"></polygon>
+
+            <rect x="180" y="65" width="120" height="60"></rect>
+            <text x="240" y="90" text-anchor="middle">строение</text>
+            <text x="240" y="108" text-anchor="middle" class="small">признак</text>
+
+            <line x1="300" y1="95" x2="335" y2="95"></line>
+            <polygon points="335,95 325,90 325,100"></polygon>
+
+            <rect x="340" y="65" width="120" height="60"></rect>
+            <text x="400" y="90" text-anchor="middle">процесс</text>
+            <text x="400" y="108" text-anchor="middle" class="small">что происходит</text>
+
+            <line x1="460" y1="95" x2="495" y2="95"></line>
+            <polygon points="495,95 485,90 485,100"></polygon>
+
+            <rect x="500" y="65" width="120" height="60"></rect>
+            <text x="560" y="90" text-anchor="middle">функция</text>
+            <text x="560" y="108" text-anchor="middle" class="small">зачем</text>
+
+            <line x1="620" y1="95" x2="655" y2="95"></line>
+            <polygon points="655,95 645,90 645,100"></polygon>
+
+            <rect x="660" y="65" width="80" height="60"></rect>
+            <text x="700" y="90" text-anchor="middle">вывод</text>
+            <text x="700" y="108" text-anchor="middle" class="small">пример</text>
+          </svg>
+        </article>
+
+        <article class="scheme-card">
+          <h3>схема: работа с таблицей</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 190" role="img" aria-label="алгоритм работы с биологической таблицей">
+            <rect x="20" y="65" width="120" height="60"></rect>
+            <text x="80" y="90" text-anchor="middle">заголовок</text>
+            <text x="80" y="108" text-anchor="middle" class="small">о чём таблица</text>
+
+            <line x1="140" y1="95" x2="175" y2="95"></line>
+            <polygon points="175,95 165,90 165,100"></polygon>
+
+            <rect x="180" y="65" width="120" height="60"></rect>
+            <text x="240" y="90" text-anchor="middle">столбцы</text>
+            <text x="240" y="108" text-anchor="middle" class="small">признаки</text>
+
+            <line x1="300" y1="95" x2="335" y2="95"></line>
+            <polygon points="335,95 325,90 325,100"></polygon>
+
+            <rect x="340" y="65" width="120" height="60"></rect>
+            <text x="400" y="90" text-anchor="middle">строки</text>
+            <text x="400" y="108" text-anchor="middle" class="small">объекты</text>
+
+            <line x1="460" y1="95" x2="495" y2="95"></line>
+            <polygon points="495,95 485,90 485,100"></polygon>
+
+            <rect x="500" y="65" width="120" height="60"></rect>
+            <text x="560" y="90" text-anchor="middle">сравнение</text>
+            <text x="560" y="108" text-anchor="middle" class="small">общее и различное</text>
+
+            <line x1="620" y1="95" x2="655" y2="95"></line>
+            <polygon points="655,95 645,90 645,100"></polygon>
+
+            <rect x="660" y="65" width="80" height="60"></rect>
+            <text x="700" y="90" text-anchor="middle">вывод</text>
+            <text x="700" y="108" text-anchor="middle" class="small">ответ</text>
+          </svg>
+        </article>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Методический акцент:</strong> слабый ученик часто «видит» картинку или таблицу,
+          но не понимает их как модель. Нужно регулярно спрашивать:
+          «Какой объект?», «Какой признак?», «Какой процесс?», «Какое значение для организма?».
+        </p>
+      </div>
+    </section>
+
+    <section id="cell">
+      <h2>7. клетка как основная единица жизни</h2>
+      <p>
+        Модуль «Клетка» является базовым для понимания всей биологии. Здесь формируются знания
+        о химическом составе клетки, строении, обмене веществ, генетической информации,
+        делении и жизненном цикле.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 6. основные органоиды клетки</caption>
+          <thead>
+            <tr>
+              <th>органоид или структура</th>
+              <th>строение</th>
+              <th>функция</th>
+              <th>на что обращать внимание</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>клеточная мембрана</td>
+              <td>двойной слой липидов, белки</td>
+              <td>отграничивает клетку, транспорт, рецепция</td>
+              <td>избирательная проницаемость</td>
+            </tr>
+            <tr>
+              <td>цитоплазма</td>
+              <td>коллоидный раствор, органоиды</td>
+              <td>среда для процессов, транспорт</td>
+              <td>включает гиалоплазму и включения</td>
+            </tr>
+            <tr>
+              <td>ядро</td>
+              <td>оболочка, хроматин, ядрышко</td>
+              <td>хранение ДНК, регуляция обмена</td>
+              <td>у эукариот отделено мембраной</td>
+            </tr>
+            <tr>
+              <td>митохондрии</td>
+              <td>двойная мембрана, кристы</td>
+              <td>клеточное дыхание, образование АТФ</td>
+              <td>энергетические станции клетки</td>
+            </tr>
+            <tr>
+              <td>рибосомы</td>
+              <td>рНК и белки</td>
+              <td>синтез белка</td>
+              <td>бывают свободные и в эндоплазматической сети</td>
+            </tr>
+            <tr>
+              <td>эндоплазматическая сеть</td>
+              <td>каналы и полости</td>
+              <td>транспорт, синтез липидов, обезвреживание</td>
+              <td>шероховатая и гладкая</td>
+            </tr>
+            <tr>
+              <td>аппарат Гольджи</td>
+              <td>мембранные цистерны</td>
+              <td>сортировка, упаковка, секреция</td>
+              <td>образует пузырьки и лизосомы</td>
+            </tr>
+            <tr>
+              <td>лизосомы</td>
+              <td>мембранные пузырьки с ферментами</td>
+              <td>расщепление веществ</td>
+              <td>внутриклеточное пищеварение</td>
+            </tr>
+            <tr>
+              <td>хлоропласты</td>
+              <td>двойная мембрана, тилакоиды, строма</td>
+              <td>фотосинтез</td>
+              <td>есть у растений и некоторых водорослей</td>
+            </tr>
+            <tr>
+              <td>клеточная стенка</td>
+              <td>целлюлоза у растений</td>
+              <td>защита, форма, тургор</td>
+              <td>нет у животных клеток</td>
+            </tr>
+            <tr>
+              <td>вакуоли</td>
+              <td>мембранные полости</td>
+              <td>хранение, тургор, пищеварение</td>
+              <td>велики у зрелых растительных клеток</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 7. основные биологические процессы в клетке</caption>
+          <thead>
+            <tr>
+              <th>процесс</th>
+              <th>где происходит</th>
+              <th>вход</th>
+              <th>выход</th>
+              <th>значение</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>фотосинтез</td>
+              <td>хлоропласты</td>
+              <td>углекислый газ, вода, свет</td>
+              <td>глюкоза, кислород</td>
+              <td>создание органических веществ и кислорода</td>
+            </tr>
+            <tr>
+              <td>клеточное дыхание</td>
+              <td>цитоплазма и митохондрии</td>
+              <td>глюкоза, кислород</td>
+              <td>углекислый газ, вода, АТФ</td>
+              <td>обеспечение клетки энергией</td>
+            </tr>
+            <tr>
+              <td>репликация ДНК</td>
+              <td>ядро</td>
+              <td>матричная ДНК</td>
+              <td>две молекулы ДНК</td>
+              <td>передача наследственной информации</td>
+            </tr>
+            <tr>
+              <td>транскрипция</td>
+              <td>ядро</td>
+              <td>ДНК</td>
+              <td>РНК</td>
+              <td>считывание информации для синтеза белка</td>
+            </tr>
+            <tr>
+              <td>трансляция</td>
+              <td>рибосомы</td>
+              <td>матричная РНК, аминокислоты</td>
+              <td>белок</td>
+              <td>реализация генетической информации</td>
+            </tr>
+            <tr>
+              <td>митоз</td>
+              <td>делящаяся клетка</td>
+              <td>2n хромосом</td>
+              <td>две клетки 2n</td>
+              <td>рост, обновление, бесполое размножение</td>
+            </tr>
+            <tr>
+              <td>мейоз</td>
+              <td>половые клетки</td>
+              <td>2n хромосом</td>
+              <td>четыре клетки n</td>
+              <td>образование гамет, комбинативная изменчивость</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="formula-box">
+        <h4>уравнение фотосинтеза</h4>
+        <p class="formula bio">6CO<sub>2</sub> + 6H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub></p>
+        <p>
+          При освещении и участии хлоропластов углекислый газ и вода превращаются
+          в глюкозу и кислород.
+        </p>
+      </div>
+
+      <div class="formula-box">
+        <h4>уравнение кислородного дыхания</h4>
+        <p class="formula bio">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub> → 6CO<sub>2</sub> + 6H<sub>2</sub>O + энергия</p>
+        <p>
+          Органические вещества окисляются, и энергия запасается в форме АТФ.
+        </p>
+      </div>
+
+      <div class="formula-box">
+        <h4>принцип комплементарности ДНК</h4>
+        <p class="formula bio">A = T, G ≡ C</p>
+        <p>
+          Аденин соединяется с тимином двумя связями, гуанин с цитозином — тремя.
+          Если аденинов 20%, то тиминов тоже 20%, а гуанинов и цитозинов по 30%.
+        </p>
+      </div>
+
+      <div class="formula-box">
+        <h4>увеличение микроскопа</h4>
+        <p class="formula">увеличение = увеличение объектива × увеличение окуляра</p>
+        <p>
+          Например, объектив 10× и окуляр 8× дают увеличение 80×.
+        </p>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Методический совет:</strong> при изучении клетки обязательно используйте
+          сравнительные таблицы: растительная и животная клетка, эукариоты и прокариоты,
+          митоз и мейоз, фотосинтез и дыхание. Это помогает слабоуспевающим ученикам
+          видеть различия и не смешивать понятия.
+        </p>
+      </div>
+    </section>
+
+    <section id="kingdoms">
+      <h2>8. многообразие организмов</h2>
+      <p>
+        Знания о царствах живой природы помогают учителю систематизировать строение,
+        жизнедеятельность, размножение и роль организмов в природе и хозяйстве человека.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 8. сравнение царств живой природы</caption>
+          <thead>
+            <tr>
+              <th>царство</th>
+              <th>тип клеток</th>
+              <th>питание</th>
+              <th>примеры</th>
+              <th>роль в природе</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>бактерии</td>
+              <td>прокариотические</td>
+              <td>автотрофы или гетеротрофы</td>
+              <td>кишечная палочка, цианобактерии</td>
+              <td>разложение, круговорот веществ, симбиоз</td>
+            </tr>
+            <tr>
+              <td>грибы</td>
+              <td>эукариотические, хитиновая стенка</td>
+              <td>гетеротрофы, всасывание</td>
+              <td>белый гриб, плесень, дрожжи</td>
+              <td>редуценты, симбиоз с растениями</td>
+            </tr>
+            <tr>
+              <td>растения</td>
+              <td>эукариотические, целлюлозная стенка</td>
+              <td>автотрофы, фотосинтез</td>
+              <td>мох, папоротник, сосна, ясень</td>
+              <td>продуценты, кислород, органика</td>
+            </tr>
+            <tr>
+              <td>животные</td>
+              <td>эукариотические, без клеточной стенки</td>
+              <td>гетеротрофы, поглощение пищи</td>
+              <td>насекомые, рыбы, птицы, млекопитающие</td>
+              <td>консументы, опыление, распространение семян</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 9. признаки живых систем</caption>
+          <thead>
+            <tr>
+              <th>признак</th>
+              <th>проявление</th>
+              <th>пример</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>обмен веществ</td>
+              <td>питание, дыхание, выделение</td>
+              <td>фотосинтез у растений, дыхание у животных</td>
+            </tr>
+            <tr>
+              <td>рост и развитие</td>
+              <td>увеличение размеров и дифференциация</td>
+              <td>прорастание семени, развитие зародыша</td>
+            </tr>
+            <tr>
+              <td>раздражимость</td>
+              <td>реакция на факторы среды</td>
+              <td>тропизмы растений, рефлексы животных</td>
+            </tr>
+            <tr>
+              <td>наследственность</td>
+              <td>передача признаков потомкам</td>
+              <td>ДНК, хромосомы, генотип</td>
+            </tr>
+            <tr>
+              <td>изменчивость</td>
+              <td>отличия между особями</td>
+              <td>мутации, рекомбинация, модификации</td>
+            </tr>
+            <tr>
+              <td>самовоспроизведение</td>
+              <td>размножение</td>
+              <td>деление клетки, образование гамет</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> вирусы относят к неклеточным формам жизни. Они содержат
+          нуклеиновую кислоту и белковую оболочку, но проявляют свойства живого только
+          внутри клетки хозяина.
+        </p>
+      </div>
+    </section>
+
+    <section id="genetics">
+      <h2>9. генетика: наследственность и изменчивость</h2>
+      <p>
+        Генетическая линия требует уверенного владения терминами и умения выполнять
+        последовательные действия: определить признаки, записать генотипы, составить гаметы,
+        построить решётку Пеннета, вывести фенотипы и вероятность.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 10. основные генетические термины</caption>
+          <thead>
+            <tr>
+              <th>термин</th>
+              <th>значение</th>
+              <th>пример</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ген</td>
+              <td>участок ДНК, определяющий признак или продукт</td>
+              <td>ген цвета семян</td>
+            </tr>
+            <tr>
+              <td>аллель</td>
+              <td>вариант одного гена</td>
+              <td>A — жёлтый цвет, a — зелёный цвет</td>
+            </tr>
+            <tr>
+              <td>доминантный признак</td>
+              <td>проявляется в гетерозиготе</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>рецессивный признак</td>
+              <td>проявляется только при отсутствии доминантного аллеля</td>
+              <td>aa</td>
+            </tr>
+            <tr>
+              <td>генотип</td>
+              <td>совокупность аллелей организма</td>
+              <td>AA, Aa, aa</td>
+            </tr>
+            <tr>
+              <td>фенотип</td>
+              <td>наблюдаемые признаки</td>
+              <td>жёлтые или зелёные семена</td>
+            </tr>
+            <tr>
+              <td>гомозигота</td>
+              <td>одинаковые аллели</td>
+              <td>AA или aa</td>
+            </tr>
+            <tr>
+              <td>гетерозигота</td>
+              <td>разные аллели</td>
+              <td>Aa</td>
+            </tr>
+            <tr>
+              <td>гамета</td>
+              <td>половая клетка с одинарным набором хромосом</td>
+              <td>n</td>
+            </tr>
+            <tr>
+              <td>зигота</td>
+              <td>слияние гамет, двойной набор</td>
+              <td>2n</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>алгоритм решения генетической задачи</h3>
+      <ol class="algorithm">
+        <li>Прочитать условие и определить признак, который анализируется.</li>
+        <li>Ввести обозначения аллелей: доминантный — большая буква, рецессивный — малая.</li>
+        <li>Записать генотипы родителей.</li>
+        <li>Определить гаметы каждого родителя.</li>
+        <li>Построить решётку Пеннета или схему скрещивания.</li>
+        <li>Записать генотипы и фенотипы потомков.</li>
+        <li>Определить вероятность или соотношение.</li>
+        <li>Проверить ответ: соответствует ли он условию и законам наследования.</li>
+      </ol>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 11. моногибридное скрещивание Aa × Aa</caption>
+          <thead>
+            <tr>
+              <th>родители</th>
+              <th>гаметы</th>
+              <th>потомки</th>
+              <th>фенотип</th>
+              <th>соотношение</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Aa × Aa</td>
+              <td>A, a и A, a</td>
+              <td>AA, Aa, Aa, aa</td>
+              <td>доминантный, доминантный, доминантный, рецессивный</td>
+              <td>3 : 1 по фенотипу, 1 : 2 : 1 по генотипу</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="formula-box">
+        <h4>вероятность в генетике</h4>
+        <p class="formula">P = число благоприятных исходов / общее число исходов</p>
+        <p>
+          Например, при скрещивании Aa × Aa вероятность появления рецессивного потомка aa
+          равна 1/4, или 25%.
+        </p>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Типичная ошибка:</strong> ученик путает генотип и фенотип, записывает
+          гаметы как генотипы или не проверяет, что гамета содержит только один аллель
+          каждого гена.
+        </p>
+      </div>
+    </section>
+
+    <section id="evolution">
+      <h2>10. эволюция: механизмы и результаты</h2>
+      <p>
+        Эволюционная линия требует понимания причин, механизмов и последствий изменения
+        живых систем. Слабоуспевающим ученикам важно не заучивать термины, а выстраивать
+        цепочку: изменчивость → отбор → изоляция → приспособленность → видообразование.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 12. движущие силы и механизмы эволюции</caption>
+          <thead>
+            <tr>
+              <th>фактор</th>
+              <th>что делает</th>
+              <th>пример</th>
+              <th>результат</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>наследственная изменчивость</td>
+              <td>создаёт различия между особями</td>
+              <td>мутации, рекомбинация при мейозе</td>
+              <td>материал для отбора</td>
+            </tr>
+            <tr>
+              <td>борьба за существование</td>
+              <td>особи конкурируют за ресурсы и выживание</td>
+              <td>пища, территория, партнёр, хищники</td>
+              <td>выживают не все</td>
+            </tr>
+            <tr>
+              <td>естественный отбор</td>
+              <td>сохраняет признаки, повышающие шансы на выживание</td>
+              <td>окраска, форма клюва, устойчивость к холоду</td>
+              <td>приспособленность</td>
+            </tr>
+            <tr>
+              <td>изоляция</td>
+              <td>ограничивает скрещивание между группами</td>
+              <td>географическая, репродуктивная</td>
+              <td>накопление различий</td>
+            </tr>
+            <tr>
+              <td>видообразование</td>
+              <td>приводит к появлению новых видов</td>
+              <td>географическое, экологическое</td>
+              <td>многообразие организмов</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 13. направления эволюции</caption>
+          <thead>
+            <tr>
+              <th>направление</th>
+              <th>суть</th>
+              <th>пример</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>биологический прогресс</td>
+              <td>увеличение численности, ареала, разнообразия</td>
+              <td>насекомые, цветковые растения</td>
+            </tr>
+            <tr>
+              <td>биологический регресс</td>
+              <td>сокращение численности, ареала, разнообразия</td>
+              <td>редкие виды под угрозой исчезновения</td>
+            </tr>
+            <tr>
+              <td>ароморфоз</td>
+              <td>крупное усложнение организации</td>
+              <td>четырёхкамерное сердце у птиц и млекопитающих</td>
+            </tr>
+            <tr>
+              <td>идиоадаптация</td>
+              <td>частные приспособления к среде</td>
+              <td>форма клюва, окраска, колючки</td>
+            </tr>
+            <tr>
+              <td>регрессивная эволюция</td>
+              <td>упрощение и потеря органов</td>
+              <td>паразитические формы, редукция органов у крота</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Вопросный метод для эволюционных задач:</strong>
+          что происходит? почему это происходит? какой фактор эволюции действует?
+          какой признак закрепляется? какой результат даёт отбор?
+        </p>
+      </div>
+    </section>
+
+    <section id="ecosystems">
+      <h2>11. экосистемы и биосфера</h2>
+      <p>
+        Экологическая линия проверяет понимание связей между организмами и средой.
+        Ученик должен уметь определять роли организмов, строить пищевые цепи, объяснять
+        круговорот веществ и последствия изменений среды.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 14. компоненты экосистемы</caption>
+          <thead>
+            <tr>
+              <th>компонент</th>
+              <th>роль</th>
+              <th>примеры</th>
+              <th>значение</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>продуценты</td>
+              <td>создают органические вещества</td>
+              <td>растения, водоросли, цианобактерии</td>
+              <td>основа пищевых цепей</td>
+            </tr>
+            <tr>
+              <td>консументы</td>
+              <td>потребляют готовые органические вещества</td>
+              <td>травоядные, хищники, всеядные</td>
+              <td>переносят вещество и энергию</td>
+            </tr>
+            <tr>
+              <td>редуценты</td>
+              <td>разлагают органические остатки</td>
+              <td>бактерии, грибы</td>
+              <td>замыкают круговорот веществ</td>
+            </tr>
+            <tr>
+              <td>абиотические факторы</td>
+              <td>неживая среда</td>
+              <td>свет, температура, вода, почва</td>
+              <td>определяют условия жизни</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 15. пищевые цепи и трофические уровни</caption>
+          <thead>
+            <tr>
+              <th>цепь</th>
+              <th>схема</th>
+              <th>что проверять</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>цепь выедания</td>
+              <td class="bio">растение → травоядное → хищник → редуценты</td>
+              <td>кто кого поедает, направление стрелок</td>
+            </tr>
+            <tr>
+              <td>цепь разложения</td>
+              <td class="bio">опавшие листья → грибы и бактерии → минеральные вещества</td>
+              <td>роль редуцентов</td>
+            </tr>
+            <tr>
+              <td>пищевая сеть</td>
+              <td class="bio">несколько перекрещивающихся цепей</td>
+              <td>устойчивость экосистемы</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> стрелка в пищевой цепи показывает направление передачи
+          вещества и энергии: от съеденного к тому, кто ест. Ошибка в направлении стрелки
+          часто приводит к потере балла.
+        </p>
+      </div>
+    </section>
+
+    <section id="human">
+      <h2>12. организм человека и гигиена</h2>
+      <p>
+        Линия «Организм человека» требует понимания взаимодействия систем органов
+        и гигиенических норм. Слабоуспевающим ученикам полезно опираться на таблицы
+        «система — орган — функция — правило здоровьесбережения».
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 16. основные системы организма человека</caption>
+          <thead>
+            <tr>
+              <th>система</th>
+              <th>основные органы</th>
+              <th>функция</th>
+              <th>гигиеническое правило</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>нервная</td>
+              <td>головной и спинной мозг, нервы, органы чувств</td>
+              <td>регуляция, рефлексы, координация</td>
+              <td>режим сна, снижение информационной нагрузки</td>
+            </tr>
+            <tr>
+              <td>эндокринная</td>
+              <td>гипофиз, щитовидная железа, надпочечники, поджелудочная</td>
+              <td>гормональная регуляция</td>
+              <td>сбалансированное питание, контроль йода и сахара</td>
+            </tr>
+            <tr>
+              <td>сердечно-сосудистая</td>
+              <td>сердце, сосуды, кровь</td>
+              <td>транспорт веществ, газов, гормонов</td>
+              <td>движение, контроль давления, отказ от курения</td>
+            </tr>
+            <tr>
+              <td>дыхательная</td>
+              <td>носовые пути, гортань, трахея, бронхи, лёгкие</td>
+              <td>газообмен</td>
+              <td>чистый воздух, дыхательная гимнастика, профилактика инфекций</td>
+            </tr>
+            <tr>
+              <td>пищеварительная</td>
+              <td>рот, желудок, кишечник, железы</td>
+              <td>переваривание и всасывание</td>
+              <td>режим питания, гигиена пищи, клетчатка</td>
+            </tr>
+            <tr>
+              <td>выделительная</td>
+              <td>почки, мочевыводящие пути, кожа, лёгкие</td>
+              <td>удаление продуктов обмена</td>
+              <td>водный режим, профилактика инфекций</td>
+            </tr>
+            <tr>
+              <td>иммунная</td>
+              <td>костный мозг, лимфоузлы, селезёнка, лейкоциты</td>
+              <td>защита от патогенов</td>
+              <td>вакцинация, закаливание, гигиена</td>
+            </tr>
+            <tr>
+              <td>опорно-двигательная</td>
+              <td>скелет, мышцы, суставы</td>
+              <td>опора, движение, защита органов</td>
+              <td>осанка, физическая активность, безопасность</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="formula-box">
+        <h4>минутный объём крови</h4>
+        <p class="formula">МОК = частота сердечных сокращений × ударный объём</p>
+        <p>
+          Например, при 70 ударах в минуту и ударном объёме 70 мл минутный объём
+          составляет примерно 4900 мл.
+        </p>
+      </div>
+    </section>
+
+    <section id="lessons">
+      <h2>13. типы уроков и их структура</h2>
+      <p>
+        Для работы со слабоуспевающими важно не только содержание, но и форма урока.
+        Разные типы уроков решают разные задачи: повторение, усвоение нового, закрепление,
+        систематизация, проверка знаний.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 17. ориентировочная структура типов уроков</caption>
+          <thead>
+            <tr>
+              <th>этап урока</th>
+              <th>комбинированный</th>
+              <th>усвоения новых знаний</th>
+              <th>закрепления</th>
+              <th>повторения</th>
+              <th>систематизации и обобщения</th>
+              <th>проверки и оценки знаний</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>организационный</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+            </tr>
+            <tr>
+              <td>проверка домашнего задания</td>
+              <td>+</td>
+              <td>–</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+              <td>–</td>
+            </tr>
+            <tr>
+              <td>актуализация знаний</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+              <td>ведущий</td>
+              <td>+</td>
+              <td>–</td>
+            </tr>
+            <tr>
+              <td>усвоение новых знаний</td>
+              <td>+</td>
+              <td>ведущий</td>
+              <td>–</td>
+              <td>замена на повторение</td>
+              <td>замена на обобщение</td>
+              <td>–</td>
+            </tr>
+            <tr>
+              <td>закрепление изучаемого материала</td>
+              <td>+</td>
+              <td>+</td>
+              <td>ведущий</td>
+              <td>+</td>
+              <td>+</td>
+              <td>–</td>
+            </tr>
+            <tr>
+              <td>систематизация и обобщение</td>
+              <td>+</td>
+              <td>–</td>
+              <td>+</td>
+              <td>+</td>
+              <td>ведущий</td>
+              <td>+</td>
+            </tr>
+            <tr>
+              <td>проверка и оценка знаний</td>
+              <td>+</td>
+              <td>–</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+              <td>ведущий</td>
+            </tr>
+            <tr>
+              <td>домашнее задание</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Методический совет:</strong> для слабоуспевающих не стоит перегружать
+          комбинированный урок. Лучше выделить отдельный урок повторения или закрепления,
+          где ученик спокойно разбирает одну операцию: термин, таблицу, схему, процесс.
+        </p>
+        <p>
+          Знак «+» означает наличие этапа, «–» отсутствие этапа, «ведущий» — основной этап урока.
+          Структура может варьироваться в зависимости от цели, содержания и уровня класса.
+        </p>
+      </div>
+
+      <h3>требования к современному уроку</h3>
+      <ul>
+        <li>Использование новейших достижений науки и передовой педагогической практики.</li>
+        <li>Реализация в оптимальном соотношении всех дидактических принципов и правил.</li>
+        <li>Обеспечение надлежащих условий для продуктивной познавательной деятельности.</li>
+        <li>Установление осознаваемых учащимися межпредметных связей.</li>
+        <li>Связь с ранее изученными знаниями и опытом обучающихся.</li>
+        <li>Мотивация и активизация развития всех сфер личности.</li>
+        <li>Логичность и эмоциональность всех этапов.</li>
+        <li>Эффективное использование педагогических средств.</li>
+        <li>Связь с повседневной жизнью и личным опытом.</li>
+        <li>Формирование умения учиться и потребности пополнять знания.</li>
+        <li>Проектирование и планирование каждого урока, диагностика результатов.</li>
+      </ul>
+
+      <h3>алгоритм подготовки учителя к уроку</h3>
+      <ol class="algorithm">
+        <li>Познакомьтесь с разделом рабочей программы, сопоставьте с кодификатором ЕГЭ.</li>
+        <li>Повторите материал по учебнику и дополнительным источникам, выделите главное.</li>
+        <li>Сформулируйте цель урока и задачи, ориентируясь на требования кодификатора.</li>
+        <li>Наметьте траекторию достижения цели с учётом конкретных обучающихся.</li>
+        <li>Ознакомьтесь с возможными вариантами проведения урока.</li>
+        <li>Выберите наиболее результативные методы и приёмы.</li>
+        <li>Определите необходимые средства обучения и оборудование.</li>
+        <li>Продумайте этапы урока и смоделируйте деятельность учащихся.</li>
+        <li>Подберите задания из типовых экзаменационных вариантов ЕГЭ.</li>
+        <li>Зафиксируйте всё в план или план-конспект урока.</li>
+        <li>Подготовьте наглядные пособия и учебное оборудование.</li>
+      </ol>
+    </section>
+
+    <section id="lss">
+      <h2>14. лекционно-семинарская система занятий</h2>
+      <p>
+        Лекционно-семинарская система помогает чередовать объяснение, практику, обсуждение
+        и контроль. Особенно полезна при изучении крупных модулей: клетка, организм, вид,
+        экосистемы, человек.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 18. формы занятий и их назначение</caption>
+          <thead>
+            <tr>
+              <th>форма</th>
+              <th>назначение</th>
+              <th>приём для слабоуспевающих</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>лекция</td>
+              <td>системное объяснение теории</td>
+              <td>план конспекта, опорные точки, схемы, краткие выводы</td>
+            </tr>
+            <tr>
+              <td>традиционный урок</td>
+              <td>беседа, упражнения, проверка</td>
+              <td>пошаговые задания, устное комментирование</td>
+            </tr>
+            <tr>
+              <td>семинар</td>
+              <td>обсуждение, доклады, решение проблем</td>
+              <td>короткие сообщения, шаблоны ответа, работа в парах</td>
+            </tr>
+            <tr>
+              <td>практикум</td>
+              <td>наблюдение, эксперимент, микропрепараты</td>
+              <td>готовый план наблюдения, таблица результатов</td>
+            </tr>
+            <tr>
+              <td>консультация</td>
+              <td>индивидуальная помощь</td>
+              <td>разбор конкретной ошибки, повторение дефицита</td>
+            </tr>
+            <tr>
+              <td>экскурсия</td>
+              <td>работа в природной среде</td>
+              <td>маршрутный лист, наблюдение, фиксация признаков</td>
+            </tr>
+            <tr>
+              <td>деловая игра</td>
+              <td>моделирование ролей и процессов</td>
+              <td>простые роли: продуцент, консумент, редуцент</td>
+            </tr>
+            <tr>
+              <td>дискуссия или диспут</td>
+              <td>аргументация и сравнение позиций</td>
+              <td>шаблон: тезис — доказательство — пример — вывод</td>
+            </tr>
+            <tr>
+              <td>собеседование</td>
+              <td>устная проверка понимания</td>
+              <td>короткие вопросы с опорой на таблицу или схему</td>
+            </tr>
+            <tr>
+              <td>зачёт</td>
+              <td>итоговый контроль модуля</td>
+              <td>заранее известные критерии, возможность пересдачи части</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>лекционное занятие</h3>
+      <p>
+        Лекция — систематическое последовательное изложение учебного материала,
+        преимущественно теоретического содержания. Она характеризуется актуальностью
+        изучаемой проблемы, глубиной материала и теоретической базой.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 19. типология ученических лекций</caption>
+          <thead>
+            <tr>
+              <th>тип лекции</th>
+              <th>назначение</th>
+              <th>пример темы</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>вводная</td>
+              <td>знакомство с основными теоретическими вопросами темы, раздела</td>
+              <td>«Основные положения эволюционной теории Ч. Дарвина»</td>
+            </tr>
+            <tr>
+              <td>установочная</td>
+              <td>сжатое, компактное изложение основного материала с последующим изучением на семинаре</td>
+              <td>«Основные направления развития органического мира на Земле»</td>
+            </tr>
+            <tr>
+              <td>тематическая</td>
+              <td>изучение важного вопроса или проблемы</td>
+              <td>«Современная эволюционная теория»</td>
+            </tr>
+            <tr>
+              <td>обобщающая</td>
+              <td>завершение изучения темы, раздела или курса, проверка знаний</td>
+              <td>«Значение эволюционной теории для развития биологии»</td>
+            </tr>
+            <tr>
+              <td>обзорная</td>
+              <td>рассмотрение узловых вопросов в ознакомительном плане</td>
+              <td>«Недарвиновские теории эволюции»</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> продолжительность школьной лекции должна составлять 25–45 минут.
+          Важно обеспечить смену видов деятельности и включение заданий из открытого банка ЕГЭ
+          для обсуждения.
+        </p>
+      </div>
+
+      <h3>семинарское занятие</h3>
+      <p>
+        Семинар — особая организационная форма учебно-воспитательного процесса, направленная
+        на самостоятельное получение обучающимися новых знаний, изучение литературы
+        и коллективное обсуждение под руководством учителя запланированных вопросов.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 20. типы семинаров</caption>
+          <thead>
+            <tr>
+              <th>тип</th>
+              <th>назначение</th>
+              <th>пример темы</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>повторительно-обобщающий</td>
+              <td>повторение и обобщение изученного материала, отработка прикладных навыков</td>
+              <td>«Закономерности эволюции, возникновения и развития органического мира на Земле»</td>
+            </tr>
+            <tr>
+              <td>семинар по изучению нового материала</td>
+              <td>самостоятельная проработка нового материала с последующим обсуждением</td>
+              <td>«Химическая организация клетки», «История становления и развития генетики»</td>
+            </tr>
+            <tr>
+              <td>комплексный смешанный</td>
+              <td>углубление, расширение и дополнение материала после установочной лекции</td>
+              <td>проводится сразу после лекции по теме</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>этапы подготовки семинара</h3>
+      <ol class="algorithm">
+        <li>Выбор темы семинара, значимой и содержащей ключевые понятия.</li>
+        <li>Определение цели, задач и типа семинара.</li>
+        <li>Составление плана семинара и вопросов: 4–5 основных, 2–3 дополнительных.</li>
+        <li>Подбор литературы и ресурсов.</li>
+        <li>Определение заданий для обучающихся: доклады, сообщения, наглядные пособия.</li>
+        <li>Консультация для обучающихся.</li>
+        <li>Составление конспектов выступлений.</li>
+        <li>Подготовка обучающихся к выступлению.</li>
+      </ol>
+    </section>
+
+    <section id="methods">
+      <h2>15. методы обучения и уровни деятельности</h2>
+      <p>
+        Для слабоуспевающих важно начинать с объяснительно-иллюстративного
+        и репродуктивного уровня, затем постепенно переходить к частично-поисковому
+        и исследовательскому.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 21. классификация методов обучения</caption>
+          <thead>
+            <tr>
+              <th>метод</th>
+              <th>вид деятельности обучающегося</th>
+              <th>уровень умственной деятельности</th>
+              <th>уровень знаний</th>
+              <th>когда применять</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>объяснительно-иллюстративный</td>
+              <td>получение знаний с помощью преподавателя</td>
+              <td>I — узнавание</td>
+              <td>I — знания-знакомства</td>
+              <td>новое понятие, сложный процесс</td>
+            </tr>
+            <tr>
+              <td>репродуктивный</td>
+              <td>применение изученного на основе образца</td>
+              <td>II — воспроизведение</td>
+              <td>II — знания-копии</td>
+              <td>закрепление терминов, таблиц, генетических задач</td>
+            </tr>
+            <tr>
+              <td>проблемное изложение</td>
+              <td>изучение способов решения проблемных задач</td>
+              <td>III — применение</td>
+              <td>III — знание-умение</td>
+              <td>сложные темы, причинно-следственные связи</td>
+            </tr>
+            <tr>
+              <td>частично-поисковый</td>
+              <td>активный поиск решения под руководством преподавателя</td>
+              <td>III–IV — применение и творчество</td>
+              <td>III–IV — умение и трансформация</td>
+              <td>связь строения и функции, эволюционные примеры</td>
+            </tr>
+            <tr>
+              <td>исследовательский</td>
+              <td>самостоятельный поиск варианта решения</td>
+              <td>IV — творчество</td>
+              <td>IV — знание-трансформация</td>
+              <td>проекты, наблюдения, лабораторные работы</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 22. как усилить традиционное упражнение по биологии</caption>
+          <thead>
+            <tr>
+              <th>традиционный вариант</th>
+              <th>усиленный вариант</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Определите тип мутации.</td>
+              <td>
+                Определите тип мутации. По каким признакам вы это узнали? Какие уровни
+                организации затрагивает мутация? Как проверить ответ по схеме?
+              </td>
+            </tr>
+            <tr>
+              <td>Решите генетическую задачу.</td>
+              <td>
+                Решите задачу. Какие гены доминируют? Каковы генотипы родителей? Какой закон
+                наследования применяется? Проверьте расщепление по фенотипу.
+              </td>
+            </tr>
+            <tr>
+              <td>Заполните таблицу «Виды изменчивости».</td>
+              <td>
+                Заполните таблицу. Чем отличается модификационная изменчивость от мутационной?
+                Приведите примеры. Как изменчивость связана с генотипом и фенотипом?
+              </td>
+            </tr>
+            <tr>
+              <td>Определите характер наследования признака по родословной.</td>
+              <td>
+                Определите характер наследования. Доминантный или рецессивный признак?
+                Сцеплен ли с полом? Какие генотипы у родителей и потомков? Какова вероятность
+                рождения ребёнка с признаком?
+              </td>
+            </tr>
+            <tr>
+              <td>Составьте пищевую цепь.</td>
+              <td>
+                Составьте цепь. Кто продуцент, консумент, редуцент? Куда направлена стрелка?
+                Что произойдёт при выпадении одного звена?
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Принцип:</strong> ученик должен испытывать успех, видеть свои достижения
+          и получать понятный путь ликвидации пробелов.
+        </p>
+      </div>
+    </section>
+
+    <section id="assessment">
+      <h2>16. формирующее оценивание</h2>
+      <p>
+        Формирующее оценивание — это оценивание для обучения. Оно помогает учителю и ученику
+        понять, насколько успешно идёт сам учебный процесс, а не только зафиксировать
+        итоговый результат.
+      </p>
+
+      <h3>принципы</h3>
+      <ul>
+        <li>оценивание ученика относительно его самого, а не относительно других;</li>
+        <li>проверка развития навыков, а не приписывание способностей;</li>
+        <li>быстрая и оперативная обратная связь;</li>
+        <li>поиск лучших учебных достижений, а не только типичных ошибок;</li>
+        <li>открытость и понятность критериев;</li>
+        <li>регулярность: оценивание встроено в урок, а не только в контрольную работу;</li>
+        <li>участие ученика в самооценке и взаимопроверке.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 23. виды оценивания на уроках биологии</caption>
+          <thead>
+            <tr>
+              <th>вид</th>
+              <th>когда проводится</th>
+              <th>цель</th>
+              <th>инструменты</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>предварительное</td>
+              <td>в начале года или перед новой темой.</td>
+              <td>
+                выяснить уровень готовности, обнаружить пробелы в терминах, клетке, генетике,
+                экологии, анатомии.
+              </td>
+              <td>
+                мини-диагностика, устная проверка, таблица «знаю / не знаю», простая схема.
+              </td>
+            </tr>
+            <tr>
+              <td>текущее</td>
+              <td>в процессе обучения.</td>
+              <td>
+                констатировать достижения, корректировать способ действия, развивать самоконтроль.
+              </td>
+              <td>
+                карточки с алгоритмом, взаимопроверка таблиц, анализ ошибки, самооценка ответа.
+              </td>
+            </tr>
+            <tr>
+              <td>промежуточное</td>
+              <td>после большой темы или модуля.</td>
+              <td>
+                проверить соответствие результата требованиям и довести до нужного уровня.
+              </td>
+              <td>
+                опорная схема, тематическая работа, мини-проект, защита решения генетической задачи.
+              </td>
+            </tr>
+            <tr>
+              <td>итоговое</td>
+              <td>после изучения курса или его части.</td>
+              <td>
+                зафиксировать уровень освоения знаний и умений.
+              </td>
+              <td>
+                комбинированная проверочная работа, разбор типичных ошибок, тест с комментарием.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Работа над ошибками</strong> должна быть не наказанием, а материалом для роста:
+          ученик определяет тип ошибки, находит правило или закон, записывает верное решение,
+          приводит свой пример.
+        </p>
+      </div>
+    </section>
+
+    <section id="errors">
+      <h2>17. типичные ошибки и как их предотвращать</h2>
+      <p>
+        Системная работа с типичными ошибками помогает учителю не просто исправить конкретную
+        задачу, а сформировать у ученика устойчивый способ действия.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 24. типичные ошибки по биологии</caption>
+          <thead>
+            <tr>
+              <th>ошибка</th>
+              <th>как проявляется</th>
+              <th>что делать учителю</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>смешение терминов</td>
+              <td>
+                ученик применяет признаки одного понятия к другому: ткань и орган,
+                вид и популяция, митоз и мейоз.
+              </td>
+              <td>
+                использовать сравнительные таблицы и карточки «признак — объект».
+              </td>
+            </tr>
+            <tr>
+              <td>нет связи строения и функции</td>
+              <td>
+                ученик называет органоид или орган, но не объясняет, почему он выполняет функцию.
+              </td>
+              <td>
+                вводить схему: строение → свойство → функция → значение.
+              </td>
+            </tr>
+            <tr>
+              <td>неверное направление процессов</td>
+              <td>
+                путает стрелки в пищевой цепи, потоки энергии, этапы биосинтеза белка.
+              </td>
+              <td>
+                тренировать чтение схем и пересказ процесса по шагам.
+              </td>
+            </tr>
+            <tr>
+              <td>ошибки в генетике</td>
+              <td>
+                неверно определяет гаметы, путает генотип и фенотип, не считает вероятность.
+              </td>
+              <td>
+                использовать алгоритм: родители → гаметы → решётка → генотипы → фенотипы.
+              </td>
+            </tr>
+            <tr>
+              <td>неполный ответ</td>
+              <td>
+                ученик приводит один пример там, где требуется несколько обоснований.
+              </td>
+              <td>
+                требовать план ответа: тезис, доказательство, пример, вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>неумение работать с таблицей</td>
+              <td>
+                смотрит на отдельную клетку, не сопоставляет строки и столбцы.
+              </td>
+              <td>
+                вводить алгоритм: заголовок → оси → данные → сравнение → вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>заучивание без понимания</td>
+              <td>
+                ученик повторяет текст, но не может применить знание в новой ситуации.
+              </td>
+              <td>
+                давать изменённые задачи, требовать объяснение своими словами.
+              </td>
+            </tr>
+            <tr>
+              <td>игнорирование единиц и величин</td>
+              <td>
+                ошибки в увеличении микроскопа, процентах, вероятности, размерах организмов.
+              </td>
+              <td>
+                записывать единицы в каждом действии и проверять реалистичность.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="exam">
+      <h2>18. организация подготовки к экзамену</h2>
+      <p>
+        Успех выполнения экзаменационной работы зависит не только от знаний по биологии,
+        но и от умения работать с текстом, таблицами, схемами, графиками, экспериментами
+        и формулировать полный ответ.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 25. практические ориентиры подготовки</caption>
+          <thead>
+            <tr>
+              <th>аспект</th>
+              <th>что делать учителю</th>
+              <th>что должен уметь ученик</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>работа с текстом</td>
+              <td>
+                Разбирать формулировки заданий, учить выделять объект, процесс, вопрос, ограничение.
+              </td>
+              <td>
+                Понимать условие и отвечать именно на заданный вопрос.
+              </td>
+            </tr>
+            <tr>
+              <td>таблицы и схемы</td>
+              <td>
+                Регулярно давать задания на чтение сравнительных таблиц, родословных,
+                пищевых цепей, циклов деления.
+              </td>
+              <td>
+                Находить данные, сравнивать, делать вывод, объяснять выбор.
+              </td>
+            </tr>
+            <tr>
+              <td>терминология</td>
+              <td>
+                Вводить минимум терминов по каждому модулю и проверять их в контексте.
+              </td>
+              <td>
+                Использовать корректные биологические термины, а не бытовые замены.
+              </td>
+            </tr>
+            <tr>
+              <td>генетические задачи</td>
+              <td>
+                Тренировать простые и изменённые задачи, требовать записей гамет и решения.
+              </td>
+              <td>
+                Выполнять алгоритм и проверять вероятность.
+              </td>
+            </tr>
+            <tr>
+              <td>развёрнутый ответ</td>
+              <td>
+                Учить структуре: положение, объяснение, пример, вывод.
+              </td>
+              <td>
+                Приводить не менее указанного числа обоснований и не заменять их списком.
+              </td>
+            </tr>
+            <tr>
+              <td>эксперимент</td>
+              <td>
+                Использовать лабораторные работы, наблюдения, виртуальные эксперименты.
+              </td>
+              <td>
+                Отличать факт от вывода, объяснять результат опыта.
+              </td>
+            </tr>
+            <tr>
+              <td>время</td>
+              <td>
+                Учить пропускать трудные задания, сначала выполнять знакомые.
+              </td>
+              <td>
+                Рационально распределять время и оставлять резерв на проверку.
+              </td>
+            </tr>
+            <tr>
+              <td>открытый банк заданий</td>
+              <td>
+                Формировать тематические наборы, а не решать варианты подряд.
+              </td>
+              <td>
+                Узнавать тип задания и применять отработанный алгоритм.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Наименее эффективный способ подготовки</strong> — механическое прорешивание
+          типовых вариантов. Гораздо полезнее систематическое освоение школьного курса,
+          работа с типичными ошибками и тематическая тренировка базовых умений.
+        </p>
+      </div>
+    </section>
+
+    <section id="checklist">
+      <h2>19. чек-лист учителя биологии</h2>
+      <p>
+        Используйте этот список для планирования работы с классом, где высокая доля обучающихся
+        рискует не преодолеть минимальный порог. Пункты можно отмечать прямо на странице.
+        Отметки не сохраняются после перезагрузки.
+      </p>
+
+      <ul class="checklist" id="teacherChecklist">
+        <li role="checkbox" aria-checked="false" tabindex="0">проведена диагностика: термины, чтение условия, таблицы, схемы, генетика, клетка, экосистемы, человек.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">определены 3–5 ключевых дефицитов класса.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">скорректирована рабочая программа при массовых пробелах.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовлены модули: биология как наука, клетка, организм, вид, экосистемы, царства, человек.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовлены тематические наборы заданий из открытого банка ФИПИ.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">на уроках используется вопрос «Как ты это узнал: по термину, схеме, таблице, процессу или примеру?».</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют переводить текст в таблицу, схему, модель или вывод.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается связь: строение → свойство → функция → значение.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">есть системная работа с органоидами клетки и биологическими процессами.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">различаются митоз и мейоз, фотосинтез и дыхание, транскрипция и трансляция.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">в генетике ученики умеют записывать гаметы, генотипы и фенотипы.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">решаются простые моногибридные скрещивания с проверкой соотношения.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">в эволюции разбирается цепочка: изменчивость → отбор → изоляция → видообразование.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">в экосистемах ученики правильно строят пищевые цепи и определяют роли организмов.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">в анатомии человека есть таблицы «система — орган — функция — гигиена».</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используются лекции, семинары, практикумы, консультации и дискуссии.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">развёрнутый ответ оформляется по схеме: тезис → доказательство → пример → вывод.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используется формирующее оценивание с быстрой обратной связью.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовка к экзамену не подменяет обучение биологии как предмету.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">учитель регулярно фиксирует мини-успехи ученика, а не только ошибки.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">есть практика работы с реальными сюжетами: природа, здоровье, питание, экология, лабораторные опыты.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">проведён итоговый срез по модулям и составлен план коррекции.</li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>20. о проекте</h2>
+      <div class="two-col">
+        <article class="card">
+          <h3>статус проекта</h3>
+          <p>
+            Независимый бесплатный социальный офлайн-ресурс для учителей биологии, методистов,
+            классных руководителей, тьюторов и педагогических наставников.
+          </p>
+          <p>
+            Проект не является официальным ресурсом органа образования и не заменяет
+            профессиональную переподготовку или повышение квалификации.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>методика</h3>
+          <p>
+            Материал построен на идее адресной работы с учебными рисками: сначала диагностика,
+            затем корректировка программы, затем системный урок, лекционно-семинарская система
+            и формирующее оценивание.
+          </p>
+          <p>
+            Особое внимание уделяется таблицам, схемам, биологическим процессам, генетике,
+            эволюции, экосистемам и организму человека.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>актуальность</h3>
+          <p>
+            Основой служат методические рекомендации В.С. Рохлова по преподаванию биологии
+            в образовательных организациях с высокой долей обучающихся с рисками учебной
+            неуспешности, а также анализ типичных ошибок участников ЕГЭ по биологии.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>офлайн-формат</h3>
+          <p>
+            Страница работает без интернета, не собирает персональные данные, не содержит рекламы
+            и может быть сохранена на компьютер, флеш-накопитель или распечатана в PDF.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>21. поддержать проект</h2>
+      <div class="support-card">
+        <p>
+          Приложение бесплатное, без рекламы и без сбора персональных данных.
+        </p>
+
+        <p>
+          Проект входит в экосистему независимых офлайн-инструментов ANTI-AI SHIELD.
+          Поддержка добровольная и не влияет на доступ к материалам.
+        </p>
+
+        <div class="inline-control">
+          <span><strong>телефон для перевода:</strong></span>
+          <a class="phone" href="tel:+79202275676">+7 920 227-56-76</a>
+          <button class="btn small" type="button" data-action="copy-phone">копировать номер</button>
+        </div>
+
+        <p>
+          Если вы не можете поддержать деньгами, вы всё равно помогаете проекту:
+          сообщайте об ошибках, предлагайте улучшения и переводите материалы.
+        </p>
+
+        <p>
+          <strong>экосистема проектов:</strong>
+          <a href="https://ancf-hue.github.io/" target="_blank" rel="noopener noreferrer">ANTI-AI SHIELD</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      анти ии qwen академия • бесплатный html-проект • методические рекомендации по биологии • 2027
+    </div>
+  </footer>
+
+  <div id="toastRegion" aria-live="polite" aria-atomic="false"></div>
+
+  <script>
+    "use strict";
+
+    const PHONE_TEXT = "+7 920 227-56-76";
+
+    function showToast(message, type = "success") {
+      const region = document.getElementById("toastRegion");
+      if (!region) return;
+
+      const toast = document.createElement("div");
+      toast.className = "toast" + (type === "error" ? " error" : "");
+      toast.textContent = message;
+      region.appendChild(toast);
+
+      setTimeout(() => {
+        toast.remove();
+      }, 3200);
+    }
+
+    function fallbackCopy(text) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+
+      try {
+        const ok = document.execCommand("copy");
+        if (ok) {
+          showToast("номер скопирован в буфер обмена.");
+        } else {
+          showToast("не удалось скопировать. номер: " + text, "error");
+        }
+      } catch (error) {
+        showToast("не удалось скопировать. номер: " + text, "error");
+      }
+
+      textarea.remove();
+    }
+
+    async function copyPhone() {
+      const textToCopy = PHONE_TEXT;
+
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(textToCopy);
+          showToast("номер скопирован в буфер обмена.");
+          return;
+        } catch (error) {
+          fallbackCopy(textToCopy);
+          return;
+        }
+      }
+
+      fallbackCopy(textToCopy);
+    }
+
+    function toggleChecklistItem(item) {
+      const isDone = item.classList.toggle("done");
+      item.setAttribute("aria-checked", isDone ? "true" : "false");
+    }
+
+    document.addEventListener("click", (event) => {
+      const copyButton = event.target.closest("[data-action='copy-phone']");
+      if (copyButton) {
+        event.preventDefault();
+        copyPhone();
+        return;
+      }
+
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (checklistItem) {
+        toggleChecklistItem(checklistItem);
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (!checklistItem) return;
+
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleChecklistItem(checklistItem);
+      }
+    });
+  </script>
+</body>
+</html>
